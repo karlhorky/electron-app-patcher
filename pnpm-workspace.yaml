@@ -11,4 +11,3 @@ minimumReleaseAgeExclude:
   - '@upleveled/*'
   - eslint-config-upleveled
   - eslint-plugin-upleveled
-  - stylelint-config-upleveled
